@@ -1,0 +1,22 @@
+[
+  {
+    "prompt": "Generate a technical interview question for a candidate with the following experience: Experienced Python Developer with expertise in Flask, Django, and PostgreSQL. Skilled in building RESTful APIs and microservices. Strong background in data analysis using Pandas and NumPy.",
+    "completion": "Can you explain how you would handle complex state transitions in your most recent project, and what trade-offs you considered?"
+  },
+  {
+    "prompt": "Generate a technical interview question for a candidate with the following experience: Frontend Engineer proficient in React, TypeScript, and modern CSS frameworks. Developed responsive web applications with Redux state management. Passionate about UI/UX design and performance optimization.",
+    "completion": "Can you explain how you would handle complex state transitions in your most recent project, and what trade-offs you considered?"
+  },
+  {
+    "prompt": "Generate a technical interview question for a candidate with the following experience: Data Scientist with 3+ years of experience in Machine Learning and Deep Learning. Expert in TensorFlow, PyTorch, and Scikit-learn. Proven track record of delivering predictive models and insights.",
+    "completion": "Can you explain how you would handle complex state transitions in your most recent project, and what trade-offs you considered?"
+  },
+  {
+    "prompt": "Generate a technical interview question for a candidate with the following experience: Mobile App Developer specialized in Flutter and Dart. Published multiple apps on Play Store and App Store. Familiar with Firebase, State Management (Provider, Bloc), and clean architecture.",
+    "completion": "Can you explain how you would handle complex state transitions in your most recent project, and what trade-offs you considered?"
+  },
+  {
+    "prompt": "Generate a technical interview question for a candidate with the following experience: DevOps Engineer with a focus on AWS automation and CI/CD pipelines. Proficient in Docker, Kubernetes, and Terraform. Committed to improving system reliability and deployment efficiency.",
+    "completion": "Can you explain how you would handle complex state transitions in your most recent project, and what trade-offs you considered?"
+  }
+]

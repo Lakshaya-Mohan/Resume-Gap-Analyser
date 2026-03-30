@@ -1,0 +1,14 @@
+flask
+flask-cors
+sentence-transformers
+torch
+numpy
+python-dotenv
+transformers
+accelerate
+datasets
+peft
+bitsandbytes
+evaluate
+scikit-learn
+tqdm

@@ -1,0 +1,52 @@
+[
+  {
+    "text1": "Experienced Python Developer with expertise in Flask, Django, and PostgreSQL. Skilled in building RESTful APIs and microservices. Strong background in data analysis using Pandas and NumPy.",
+    "text2": "Looking for a Senior Python Engineer to design and implement scalable backend systems. Must be proficient in Flask/Django and SQL. Experience with cloud platforms (AWS/Azure) is a plus.",
+    "label": 1.0
+  },
+  {
+    "text1": "Experienced Python Developer with expertise in Flask, Django, and PostgreSQL. Skilled in building RESTful APIs and microservices. Strong background in data analysis using Pandas and NumPy.",
+    "text2": "Hiring a Frontend Developer to build interactive user interfaces using React.js. Should have strong JavaScript skills and experience with responsive design.",
+    "label": 0.0
+  },
+  {
+    "text1": "Frontend Engineer proficient in React, TypeScript, and modern CSS frameworks. Developed responsive web applications with Redux state management. Passionate about UI/UX design and performance optimization.",
+    "text2": "Hiring a Frontend Developer to build interactive user interfaces using React.js. Should have strong JavaScript skills and experience with responsive design.",
+    "label": 1.0
+  },
+  {
+    "text1": "Frontend Engineer proficient in React, TypeScript, and modern CSS frameworks. Developed responsive web applications with Redux state management. Passionate about UI/UX design and performance optimization.",
+    "text2": "Seeking a Data Scientist to join our AI team. The ideal candidate has experience with neural networks and large-scale data processing. Mastery of Python and ML libraries is required.",
+    "label": 0.0
+  },
+  {
+    "text1": "Data Scientist with 3+ years of experience in Machine Learning and Deep Learning. Expert in TensorFlow, PyTorch, and Scikit-learn. Proven track record of delivering predictive models and insights.",
+    "text2": "Seeking a Data Scientist to join our AI team. The ideal candidate has experience with neural networks and large-scale data processing. Mastery of Python and ML libraries is required.",
+    "label": 1.0
+  },
+  {
+    "text1": "Data Scientist with 3+ years of experience in Machine Learning and Deep Learning. Expert in TensorFlow, PyTorch, and Scikit-learn. Proven track record of delivering predictive models and insights.",
+    "text2": "We are looking for a Flutter Developer to create cross-platform mobile applications. Must be comfortable with Dart and integrating REST APIs.",
+    "label": 0.0
+  },
+  {
+    "text1": "Mobile App Developer specialized in Flutter and Dart. Published multiple apps on Play Store and App Store. Familiar with Firebase, State Management (Provider, Bloc), and clean architecture.",
+    "text2": "We are looking for a Flutter Developer to create cross-platform mobile applications. Must be comfortable with Dart and integrating REST APIs.",
+    "label": 1.0
+  },
+  {
+    "text1": "Mobile App Developer specialized in Flutter and Dart. Published multiple apps on Play Store and App Store. Familiar with Firebase, State Management (Provider, Bloc), and clean architecture.",
+    "text2": "Requirements for DevOps Role: Strong knowledge of Linux, Docker, and Kubernetes. Experience in setting up automated deployment pipelines and cloud infrastructure management.",
+    "label": 0.0
+  },
+  {
+    "text1": "DevOps Engineer with a focus on AWS automation and CI/CD pipelines. Proficient in Docker, Kubernetes, and Terraform. Committed to improving system reliability and deployment efficiency.",
+    "text2": "Requirements for DevOps Role: Strong knowledge of Linux, Docker, and Kubernetes. Experience in setting up automated deployment pipelines and cloud infrastructure management.",
+    "label": 1.0
+  },
+  {
+    "text1": "DevOps Engineer with a focus on AWS automation and CI/CD pipelines. Proficient in Docker, Kubernetes, and Terraform. Committed to improving system reliability and deployment efficiency.",
+    "text2": "Looking for a Senior Python Engineer to design and implement scalable backend systems. Must be proficient in Flask/Django and SQL. Experience with cloud platforms (AWS/Azure) is a plus.",
+    "label": 0.0
+  }
+]
